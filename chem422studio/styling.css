@@ -17,7 +17,8 @@ body
 
 #cooking_game
 {
-    width: 200px;
-    height: 200px;
+    background-repeat: no-repeat;
+    width: 205px;
+    height: 205px;
     background-image: url("cooking_game_pro.webp");
 }
