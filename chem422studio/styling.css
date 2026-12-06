@@ -1,0 +1,23 @@
+p
+{
+    color: white;
+}
+
+
+body
+{
+    background-color: black;
+}
+
+#main_div
+{
+    display: flex;
+    justify-content: center;
+}
+
+#cooking_game
+{
+    width: 200px;
+    height: 200px;
+    background-image: url("cooking_game_pro.webp");
+}
