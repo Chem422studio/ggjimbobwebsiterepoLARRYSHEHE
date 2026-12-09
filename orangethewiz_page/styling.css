@@ -1,0 +1,26 @@
+
+.middle
+{
+    display: flex;
+    justify-content: center;
+}
+
+body
+{
+    background-color: blue;
+}
+
+p
+{
+    color: orange;
+    font-size: 200%;
+}
+
+#bullet_game_button
+{
+    width: 64px;
+    height: 64px;
+    image-rendering: pixelated;
+    background-size: 100%;
+    background-image: url("face2.png");
+}
